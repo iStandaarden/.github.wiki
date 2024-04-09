@@ -1,2 +1,3 @@
-![header](https://github.com/iStandaarden/.github/imagesrc/header.png)
+![header](https://github.com/iStandaarden/.github/imagesrc/template_header.png) 
+
 Welcome to the .github wiki!
